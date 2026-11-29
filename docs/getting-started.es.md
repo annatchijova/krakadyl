@@ -13,7 +13,7 @@ simulado. Con tu propia clave de Meta, Muse Spark y SAM 3.1 corren en vivo.
 - Python 3.11 o superior
 - Node.js 20 o superior (para el frontend Vite)
 - git
-- Una clave de API de Meta con créditos del hackathon — es un hackathon de Meta,
+- Una clave de API de Meta con créditos del project-sprint — es un project-sprint de Meta,
   así que poné tu propia clave y mirá a Muse Spark y SAM 3.1 en acción. Sin ella,
   el núcleo determinista funciona igual; solo "Ask Muse" y las capturas de SAM se
   rechazan, de forma honesta y antes de cualquier llamada.

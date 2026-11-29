@@ -14,7 +14,7 @@ vs. verified, assigned vs. accepted vs. independently confirmed, known deadline
 vs. event-closed window — and the mandate discipline (delegated authority with
 transitive revocation, revalidated at execution time). Directed the KRAKADYL AI
 Collective across 7 models. Built during the Meta Global AI Developer
-Hackathon (building period: Oct 27 – Nov 4, 2026). Made all architecture
+project-sprint (building period: Oct 27 – Nov 4, 2026). Made all architecture
 decisions, rejected proposals that violated determinism or authority
 principles, and maintained the integrity of the pipeline throughout.
 
@@ -99,7 +99,7 @@ prior art, documented in `KRAKADYL GLOBAL RESEARCH EN.md`:
   note      = {AI Collective: Muse Spark, Muse Image, Muse Wonder (Meta),
                Claude (Anthropic), ChatGPT and Codex (OpenAI),
                Kimi (Moonshot AI).
-               Built during the Meta Global AI Developer Hackathon,
+               Built during the Meta Global AI Developer project-sprint,
                Oct 27 - Nov 4, 2026}
 }
 ```

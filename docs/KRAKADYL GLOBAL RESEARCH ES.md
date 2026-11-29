@@ -438,7 +438,7 @@ Ninguno de estos casos involucró a KRAKADYL. La columna «mecanismo relevante»
 
 - **Qué pasó (según el afectado):** el agente envió un domicilio a un comprador; Meta sostiene que pidió permiso correctamente.
 - **Mecanismo relevante:** alcance explícito del mandato (qué datos pueden salir y a quién).
-- **Incierto:** la secuencia exacta de aprobaciones. Se incluye porque Muse es el entorno del hackathon; usarlo en el pitch requiere aclarar que está disputado.
+- **Incierto:** la secuencia exacta de aprobaciones. Se incluye porque Muse es el entorno del project-sprint; usarlo en el pitch requiere aclarar que está disputado.
 
 **Simulaciones de la demo vs. casos reales.** Las demos de KRAKADYL (`case-001` a `case-004`) son **sintéticas**. Ningún resultado de demo debe presentarse como dato de un caso real.
 
@@ -950,7 +950,7 @@ Los tres usan **solo funcionalidad existente** en `main` y se reproducen con los
 
 ---
 
-## 17. Recomendaciones post-hackathon
+## 17. Recomendaciones post-project-sprint
 
 Priorizadas por lo que se puede construir y validar sin licencias comerciales. Ninguna corresponde a funcionalidades pendientes del Nivel 6: las de integración son Nivel 7.
 

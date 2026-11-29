@@ -19,7 +19,7 @@ better prepared.
 
 ![The crocodile keeps the evidence](visual/evidence.png)
 
-Built during the [Meta Global AI Developer Hackathon](https://cerebralvalley.ai/e/meta-ai-developer-hackathon)
+Built during the [Meta Global AI Developer project-sprint](https://cerebralvalley.ai/e/meta-ai-developer-project-sprint)
 (building period: Oct 27 – Nov 4, 2026) by [Anna Tchijova](https://github.com/annatchijova).
 
 ## The scenario this exists for
@@ -281,14 +281,14 @@ domain. The domain is specific. The problem is not.**
 
 ## Scope and honesty about where this stands
 
-This was built under the real constraint of a 9-day hackathon building
+This was built under the real constraint of a 9-day project-sprint building
 period (Oct 27 – Nov 4, 2026), not stretched to look bigger than it is.
 Levels not reached by the submission deadline are documented as roadmap,
 not simulated as if they were already built. See `docs/` for the
 architecture levels, the benchmark design, and what's genuinely new here
 versus what's prior art (acknowledged explicitly, not glossed over).
 
-**This project continues after the hackathon regardless of outcome.** It
+**This project continues after the project-sprint regardless of outcome.** It
 was built to be used — by Anna, and by the forensic and cybersecurity
 people in her own network — not to be abandoned once judging ends.
 

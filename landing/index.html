@@ -23,11 +23,13 @@ a{color:var(--signal)}
 img{max-width:100%}
 .wrap{max-width:1040px;margin:0 auto;padding:0 1.3rem}
 header.top{display:flex;align-items:center;gap:.7rem;padding:1.1rem 0;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:.7rem;white-space:nowrap}
 header.top .k{width:30px;height:30px;border-radius:7px;background:var(--bg);border:1px solid var(--signal);color:var(--signal);
   display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-weight:600}
-header.top strong{letter-spacing:.03em}
-header.top .sp{flex:1}
-header.top a{font-weight:700;text-decoration:none;font-size:.9rem}
+.brand strong{letter-spacing:.03em}
+.top-nav{margin-left:auto;display:flex;align-items:center;justify-content:flex-end;gap:.7rem;flex-wrap:wrap}
+.top-nav a{font-weight:700;text-decoration:none;font-size:.9rem}
+.lang-switch{border:1px solid var(--signal);border-radius:999px;padding:.38rem .72rem;color:var(--signal)}
 /* hero banner (the logo artwork, used big as a photo) */
 .hero-banner{margin:1.6rem 0 .4rem;border-radius:16px;overflow:hidden;border:1px solid var(--border);
   box-shadow:0 24px 70px rgba(0,0,0,.45)}
@@ -81,6 +83,21 @@ pre{margin:.3rem 0 0;background:#0a2b28;border:1px solid var(--border);border-ra
 .gallery img{width:100%;display:block;border-bottom:1px solid var(--border)}
 .gallery figcaption{padding:.7rem .9rem;font-size:.85rem;color:var(--muted)}
 .gallery figcaption b{color:var(--text);display:block;font-size:.84rem;margin-bottom:.12rem}
+/* videos */
+.video-wrap{display:flex;gap:1.4rem;flex-wrap:wrap;align-items:flex-start}
+.video-wrap video{width:100%;max-width:340px;border-radius:16px;border:1px solid var(--border);background:#000;display:block;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.video-wrap iframe{width:100%;max-width:560px;aspect-ratio:16/9;border:1px solid var(--border);border-radius:16px;background:#000;display:block;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.video-side{flex:1;min-width:250px}
+.video-side h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.video-side p{margin:0 0 .7rem;color:var(--muted);font-size:.95rem}
+.video-side .pill{margin:.2rem .3rem 0 0}
+.media-stack{display:grid;gap:2rem}
+.podcast-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.podcast-card{display:grid;grid-template-columns:128px 1fr;gap:1rem;align-items:center;padding:1rem}
+.podcast-card img{width:128px;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--border)}
+.podcast-card h3{margin:0 0 .4rem;font-size:1rem}
+.podcast-card p{margin:0 0 .75rem;color:var(--muted);font-size:.9rem}
+.podcast-card audio{width:100%;min-width:0}
 /* slides */
 .slides-link{display:block;border:1px solid var(--border);border-radius:13px;overflow:hidden;background:var(--panel);text-decoration:none;color:inherit;transition:border-color .15s}
 .slides-link:hover{border-color:var(--signal)}
@@ -98,7 +115,7 @@ pre{margin:.3rem 0 0;background:#0a2b28;border:1px solid var(--border);border-ra
 footer{padding:2.4rem 0 3.2rem;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem}
 footer a{font-weight:700}
 .kv{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
-@media(max-width:720px){.step{grid-template-columns:1fr}.step .lbl{padding-top:0}.grid2{grid-template-columns:1fr}.captions{grid-template-columns:1fr}}
+@media(max-width:720px){header.top{align-items:flex-start;flex-wrap:wrap}.top-nav{width:100%;margin-left:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}.top-nav a{min-height:2.5rem;display:flex;align-items:center;justify-content:center;padding:.35rem .45rem;border:1px solid var(--border);border-radius:8px;text-align:center}.top-nav .lang-switch{border-color:var(--signal)}.step{grid-template-columns:1fr}.step .lbl{padding-top:0}.grid2{grid-template-columns:1fr}.captions{grid-template-columns:1fr}.podcast-grid{grid-template-columns:1fr}}
 /* phones: the wide banner becomes a thin strip, so crop it to a portrait
    that features the crocodile head — the header and h1 already carry the name */
 @media(max-width:560px){
@@ -111,9 +128,14 @@ footer a{font-weight:700}
 <body>
 <div class="wrap">
   <header class="top">
-    <span class="k">K</span><strong>KRAKADYL</strong>
-    <span class="sp"></span>
-    <a href="https://github.com/annatchijova/krakadyl">Repo &#8599;</a>
+    <div class="brand"><span class="k">K</span><strong>KRAKADYL</strong></div>
+    <nav class="top-nav" aria-label="Page navigation">
+      <a class="lang-switch" href="/es/index.html" lang="es" hreflang="es">Español</a>
+      <a href="research-map/">Research map</a>
+      <a href="#product">A real run</a>
+      <a href="#videos">Videos</a>
+      <a href="https://github.com/annatchijova/krakadyl">Repo &#8599;</a>
+    </nav>
   </header>
 
   <div class="hero-banner">
@@ -125,7 +147,7 @@ footer a{font-weight:700}
   </div>
 
   <div class="hero">
-    <p class="eyebrow">META GLOBAL AI DEVELOPER HACKATHON &#183; 2026</p>
+    <p class="eyebrow">META GLOBAL AI DEVELOPER project-sprint &#183; 2026</p>
     <h1>The agent proposes. It never decides.</h1>
     <p class="lede">KRAKADYL is an active-investigation agent built on Meta's models. Muse Spark reasons and proposes the next
       investigative step; SAM 3.1 grounds regions in a capture. But a deterministic engine &mdash; not the model &mdash; seals every
@@ -133,8 +155,10 @@ footer a{font-weight:700}
       the chain of custody do not.</p>
     <div class="cta">
       <a class="btn btn-p" href="https://github.com/annatchijova/krakadyl">View the repository</a>
-      <a class="btn btn-s" href="KRAKADYL_Jury_Deck.pdf">Jury deck (PDF)</a>
+      <a class="btn btn-s" href="KRAKADYL_Jury_Deck.pdf">Deck (English)</a>
+      <a class="btn btn-s" href="KRAKADYL_Jury_Deck_ES.pdf">Deck (Spanish)</a>
       <a class="btn btn-s" href="#product">Watch a real run &#8595;</a>
+      <a class="btn btn-s" href="research-map/">The problem, mapped &#8599;</a>
     </div>
   </div>
 
@@ -183,6 +207,47 @@ footer a{font-weight:700}
         <figcaption><b>Delegated authority &mdash; Level 6</b>A sub-mandate hands a strictly narrower slice; it can never be wider than its parent, and dies the instant any mandate above it is revoked.</figcaption>
       </figure>
     </div>
+  </section>
+
+  <section id="case-gather">
+    <h2>A real case-gather run</h2>
+    <p class="sub">Screens from a real run of the case-gather workflow: the live case state, an authorized acquisition and its untrusted SAM candidate, the shift handoff, and supporting tools. They document what the workspace showed during the run; proposals and model output remain separate from verified evidence and authority.</p>
+    <div class="gallery">
+      <figure>
+        <img src="img/case-gather/01-case-overview.png" loading="lazy"
+          alt="KRAKADYL case-gather workspace showing the active mandate, evidence states, acquisition requirement, and a non-authoritative Muse proposal." />
+        <figcaption><b>Case state and next move</b>The workspace keeps the mandate, evidence state, and proposed next move visible together.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/case-gather/02-acquisition.png" loading="lazy"
+          alt="KRAKADYL acquisition record with an evidence capture, a SAM candidate, and an evaluation form for independent review." />
+        <figcaption><b>Acquire is not verify</b>A capture and a SAM region remain candidates until an independent evaluator records an assessment.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/case-gather/03-handoff.png" loading="lazy"
+          alt="KRAKADYL team and shift handoff view showing assigned requirements, handoff controls, and delegation boundaries." />
+        <figcaption><b>Handoff without reconstruction</b>The recorded state continues while authority and responsibility remain explicit.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/case-gather/04-tools.png" loading="lazy"
+          alt="KRAKADYL additional tools view with hypothetical comparison, Laya handoff note, and development-only simulation controls." />
+        <figcaption><b>Tools preserve boundaries</b>Hypotheticals, typed signal notes, and simulation are visibly separate from the real case.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/case-gather/05-independent-evaluation.png" loading="lazy"
+          alt="KRAKADYL independent evaluation records that the observed clocks agree within one minute but do not discriminate the outstanding requirement." />
+        <figcaption><b>Evidence can remain open</b>The evaluator records that the capture is valid but does not discriminate the requirement, so the system does not promote it to verified evidence.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/case-gather/06-unauthorized-actor-refused.png" loading="lazy"
+          alt="KRAKADYL displays a 403 refusal because the mandate belongs to investigator-A while the authenticated operator is investigator-C." />
+        <figcaption><b>Correctly refused: wrong actor</b>The API returns 403 before preparing the action because the authenticated operator is not the mandate principal.</figcaption>
+      </figure>
+    </div>
+    <div class="card" style="margin-top:1rem"><div class="bd">
+      <h3 style="margin:.1rem 0 .45rem;font-size:1.02rem">Why the 403 is the correct result</h3>
+      <p style="margin:0;color:var(--muted);font-size:.92rem">The requested <span class="mono">package_export</span> is in the case scope, but scope alone is not authority. This mandate is bound to <span class="mono">investigator-A</span>; the request was authenticated as <span class="mono">investigator-C</span>. The deterministic gate rejects it before the action is prepared, rather than letting an authenticated but unauthorized person act. The visible failure is therefore successful enforcement of the mandate boundary.</p>
+    </div></div>
   </section>
 
   <section id="calls">
@@ -274,6 +339,12 @@ not independently verified: obs-b1</pre></div></div>
     <h2>The research behind it</h2>
     <p class="sub">The problem KRAKADYL is answering &mdash; bounded authority for personal AI agents, and why the model must stay
       out of the decision path &mdash; is written up in full, with the prior art acknowledged.</p>
+    <a class="card" style="text-decoration:none;color:inherit;display:block;margin-bottom:1rem" href="research-map/">
+      <div class="bd">
+        <h3 style="margin:.1rem 0 .4rem;font-size:1.05rem">The problem, mapped &#8599;</h3>
+        <p style="margin:0;color:var(--muted);font-size:.92rem">A six-panel visual map of the research &mdash; reported vs. verified, the investigative failure modes, the domain precedents, and where KRAKADYL fits. Click any panel to zoom in.</p>
+      </div>
+    </a>
     <div class="grid2">
       <a class="card" style="text-decoration:none;color:inherit" href="https://github.com/annatchijova/krakadyl/blob/main/KRAKADYL%20GLOBAL%20RESEARCH%20EN.md"><div class="bd">
         <h3 style="margin:.1rem 0 .4rem;font-size:1rem">Global Research &#8599;</h3>
@@ -283,6 +354,102 @@ not independently verified: obs-b1</pre></div></div>
         <h3 style="margin:.1rem 0 .4rem;font-size:1rem">Research &mdash; Spanish &#8599;</h3>
         <p style="margin:0;color:var(--muted);font-size:.9rem">The same research in Spanish, in <span class="mono">docs/</span>.</p>
       </a></div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>On video</h2>
+    <p class="sub">Start with the official three-minute project-sprint presentation. The optional companion videos then offer
+      longer explainers and context for anyone who wants to go deeper.</p>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube-nocookie.com/embed/drEVUmJzjmI" title="KRAKADYL official project-sprint presentation"
+        loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="video-side">
+        <h3>Official project-sprint Presentation</h3>
+        <p>The official three-minute presentation: the problem, the solution, and a working KRAKADYL demonstration.</p>
+        <div class="kv"><a class="btn btn-s" href="https://www.youtube.com/watch?v=drEVUmJzjmI">Watch on YouTube &#8599;</a><span class="pill">3 minutes</span><span class="pill">official submission</span></div>
+      </div>
+    </div>
+    <div class="video-wrap">
+      <video src="videos/krakadyl-explainer.mp4" poster="videos/krakadyl-explainer-poster.jpg"
+        controls playsinline preload="metadata"
+        aria-label="Explainer: how KRAKADYL keeps AI investigations accountable."></video>
+      <div class="video-side">
+        <h3>How KRAKADYL Keeps AI Investigations Accountable</h3>
+        <p>A short explainer of the core idea: the agent proposes, a deterministic engine decides, and every verdict is
+          sealed &mdash; so an AI investigator gets as much autonomy as possible and exactly as much authority as necessary.</p>
+        <div class="kv">
+          <span class="pill">explainer</span>
+          <span class="pill">1:17</span>
+        </div>
+      </div>
+    </div>
+    <div class="media-stack">
+      <div class="video-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/UyX5IuvSt58" title="KRAKADYL: Beyond the 3-Minute Pitch"
+          loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="video-side">
+          <h3>Beyond the 3-Minute Pitch</h3>
+          <p>There is more to KRAKADYL than fits in three minutes. The official project-sprint presentation focuses on the problem,
+            the solution, and a working demonstration. This optional 6.5-minute companion explores the repository, international
+            research, supporting visuals, and presentation slides at a slower pace.</p>
+          <p class="note">You do not need this video to understand the official submission. It is here for anyone who wants to go deeper.</p>
+          <div class="kv"><a class="btn btn-s" href="https://youtu.be/UyX5IuvSt58">Watch on YouTube &#8599;</a><span class="pill">6:30</span><span class="pill">optional companion</span></div>
+        </div>
+      </div>
+      <div class="video-wrap">
+        <video src="videos/krakadyl-continuity.mp4" controls playsinline preload="metadata"
+          aria-label="KRAKADYL continuity video."></video>
+        <div class="video-side">
+          <h3>KRAKADYL: investigative continuity</h3>
+          <p>A longer video on preserving the thread of an investigation: the evidence, authority, and decision record remain explicit across interruptions and handoffs.</p>
+          <div class="kv">
+            <span class="pill">video</span>
+            <span class="pill">9:59</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin:0 0 .7rem;font-size:1.1rem">Listen</h3>
+        <div class="podcast-grid">
+          <article class="card podcast-card">
+            <img src="videos/reported-is-not-verified-cover.png" loading="lazy"
+              alt="KRAKADYL artwork: a crocodile guards a connected network of investigation records." />
+            <div>
+              <h3>Why Reported Is Not Verified (Spanish)</h3>
+              <p>A Spanish-language podcast on the difference between reported work and verified evidence.</p>
+              <audio controls preload="metadata" aria-label="Spanish podcast: Why Reported Is Not Verified.">
+                <source src="videos/reported-is-not-verified-es.m4a" type="audio/mp4" />
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+          </article>
+          <article class="card podcast-card">
+            <img src="videos/stopping-ai-guesses-cover.png" loading="lazy"
+              alt="KRAKADYL artwork: a crocodile eye reflects evidence states and an active investigation mandate." />
+            <div>
+            <h3>Stopping AI Guesses From Becoming Evidence</h3>
+              <p>Why AI-generated suggestions must stay separate from independently verified evidence and authority.</p>
+              <audio controls preload="metadata" aria-label="Podcast: Stopping AI Guesses From Becoming Evidence.">
+                <source src="videos/stopping-ai-guesses.m4a" type="audio/mp4" />
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+          </article>
+          <article class="card podcast-card">
+            <img src="videos/krakadyl-podcast-en-cover.png" loading="lazy"
+              alt="KRAKADYL artwork: a fractured glass vessel holds a fragile network of connected records above an open notebook." />
+            <div>
+              <h3>KRAKADYL podcast (English)</h3>
+              <p>A long-form English podcast on the investigation problems KRAKADYL is designed to contain.</p>
+              <audio controls preload="metadata" aria-label="KRAKADYL podcast in English.">
+                <source src="videos/krakadyl-podcast-en.m4a" type="audio/mp4" />
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+          </article>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -314,10 +481,9 @@ META_API_KEY=... python demo/run_case_001_muse_adversarial.py</pre>
   </div>
 
   <footer>
-    <p><strong>KRAKADYL</strong> &#183; built during the Meta Global AI Developer Hackathon, Oct&ndash;Nov 2026, by
+    <p><strong>KRAKADYL</strong> &#183; built during the Meta Global AI Developer project-sprint, Oct&ndash;Nov 2026, by
       <a href="https://github.com/annatchijova">Anna Tchijova</a>. Apache-2.0.</p>
     <p>Repository: <a href="https://github.com/annatchijova/krakadyl">github.com/annatchijova/krakadyl</a> &#183;
-      Deck: <a href="KRAKADYL_Jury_Deck.pdf">KRAKADYL_Jury_Deck.pdf</a> &#183;
       Research: <a href="https://github.com/annatchijova/krakadyl/blob/main/KRAKADYL%20GLOBAL%20RESEARCH%20EN.md">EN</a> /
       <a href="https://github.com/annatchijova/krakadyl/blob/main/docs/KRAKADYL%20GLOBAL%20RESEARCH%20ES.md">ES</a></p>
     <p style="margin-top:.8rem;font-size:.8rem">No part of this project claims to invent authority-bounded agents or agent-authorization

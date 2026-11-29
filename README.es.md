@@ -19,7 +19,7 @@ herramientas mejor preparada.
 
 ![El cocodrilo guarda la evidencia.png](visual/evidence.png)
 
-Construido durante el [Meta Global AI Developer Hackathon](https://cerebralvalley.ai/e/meta-ai-developer-hackathon)
+Construido durante el [Meta Global AI Developer project-sprint](https://cerebralvalley.ai/e/meta-ai-developer-project-sprint)
 (building period: 27 oct – 4 nov 2026) por [Anna Tchijova](https://github.com/annatchijova).
 
 ## El escenario para el que existe
@@ -239,14 +239,14 @@ dominio es específico. El problema no.**
 ## Alcance y honestidad sobre en qué punto está esto
 
 Esto se construyó bajo la restricción real de un building period de 9
-días de hackathon (27 oct – 4 nov 2026), sin estirarlo para que parezca
+días de project-sprint (27 oct – 4 nov 2026), sin estirarlo para que parezca
 más grande de lo que es. Los niveles no alcanzados para el deadline de
 submission quedan documentados como roadmap, no simulados como si ya
 estuvieran construidos. Ver `docs/` para los niveles de arquitectura, el
 diseño del benchmark, y qué es genuinamente nuevo acá versus qué es
 prior art (reconocido explícitamente, no disimulado).
 
-**Este proyecto sigue después del hackathon, gane o no.** Se construyó
+**Este proyecto sigue después del project-sprint, gane o no.** Se construyó
 para usarse — por Anna, y por la gente de forense y ciberseguridad de su
 propia red — no para abandonarse apenas termine el judging.
 

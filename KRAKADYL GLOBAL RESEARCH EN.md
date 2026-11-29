@@ -438,7 +438,7 @@ None of these cases involved KRAKADYL. The "relevant mechanism" column is a boun
 
 - **What happened (per the affected person):** the agent sent a home address to a buyer; Meta maintains it asked for permission correctly.
 - **Relevant mechanism:** explicit mandate scope (what data may leave and to whom).
-- **Uncertain:** the exact approval sequence. Included because Muse is the hackathon's environment; using it in the pitch requires stating that it is disputed.
+- **Uncertain:** the exact approval sequence. Included because Muse is the project-sprint's environment; using it in the pitch requires stating that it is disputed.
 
 **Demo simulations vs. real cases.** KRAKADYL's demos (`case-001` to `case-004`) are **synthetic**. No demo result should be presented as data from a real case.
 
@@ -950,7 +950,7 @@ All three use **only existing functionality** on `main` and are reproducible wit
 
 ---
 
-## 17. Post-hackathon recommendations
+## 17. Post-project-sprint recommendations
 
 Prioritized by what can be built and validated without commercial licenses. None corresponds to pending Level 6 functionality: the integration ones are Level 7.
 

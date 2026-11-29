@@ -2,7 +2,7 @@
 
 Per `destination-driven-construction`: the target is the final, ambitious
 product, known from day one. Time decides how many of these levels get
-reached in the hackathon window (Oct 27 – Nov 4, 2026) and after. It
+reached in the project-sprint window (Oct 27 – Nov 4, 2026) and after. It
 never decides how complete the levels actually attempted are, and it
 never decides which invariants are present from Level 1.
 
@@ -212,7 +212,7 @@ and installable dependencies are four separate categories that never
 merge. A malicious document in a case does not become an operational
 instruction by being summarized by Muse Spark or classified by Laya.
 
-This is not abstract caution. In the ten days before this hackathon's
+This is not abstract caution. In the ten days before this project-sprint's
 building period began, four independently confirmed critical
 vulnerabilities hit widely used dev infrastructure — sourced, not
 asserted:
@@ -813,7 +813,7 @@ Work that spans days or weeks of actual investigation time, not
 compressed into a demo window — persistent missions, sub-mandates,
 revisiting a case after a long gap without having lost the thread.
 
-**Status as of 2026-10-31, stated precisely, not rounded up**: the
+**Status as of 2026-11-01, stated precisely, not rounded up**: the
 authority core of this level — **sub-mandates with composition closure** —
 is implemented and tested (`krakadyl/core/delegation.py`, 21/21 in
 `tests/test_delegation.py`). A sub-mandate is a `Mandate` derived from a
@@ -849,12 +849,18 @@ separated from what is still open (ranked soonest first), so a case picked up
 after days is not treated as if nothing moved. 6 cases in
 `tests/test_continuity_gap.py` plus a gated/shaped API test.
 
-**Deliberately not built yet** (documented, not approximated): the delegation and
-resume-briefing **workspace UI** — the remaining Level 6 interface work; the
-authority and continuity mechanisms beneath it are complete and tested.
-Missions already persist and `next_move`/the shift-handoff already answer
-"what do I pick up"; the time-spanning re-orientation on top of them is
-future Level 6 work.
+**Interface strand, closed 2026-11-01:** the delegation and resume-briefing
+**workspace UI** is built on the documented endpoints — `DelegationPanel`
+(derive a sub-mandate, list delegations with live chain status, re-resolve
+authority against current persisted mandates; Bearer-gated) and `ResumePanel`
+(the resume-after-gap briefing: what lapsed purely because time passed, what
+is still open, ranked soonest first). Delegation is a first-class workspace
+panel, not a dev-only view. With the authority core, the continuity
+mechanism, the API wiring, and now the interface above them, Level 6 as
+defined here — persistent missions, sub-mandates, revisiting a case after a
+long gap without having lost the thread — is complete: `tests/test_delegation.py`,
+`tests/test_continuity_gap.py`, the HTTP delegation/resume tests, and the
+frontend build+lint gate cover it.
 
 ### Level 7 — Ecosystem
 
@@ -863,10 +869,10 @@ contracts per adapter; an exportable SDK; an independent verifier
 anyone can run without trusting KRAKADYL's own code; the benchmark
 published as an open, documented dataset.
 
-## What the hackathon window reaches is decided later, by the clock, not by this document
+## What the project-sprint window reaches is decided later, by the clock, not by this document
 
 This file does not say which levels Oct 27 – Nov 4 reaches. It says what
 each level *is*, so that whichever one the clock stops at is complete
 and correct, not approximated. See `docs/language-decision.md` for the
 Python/TypeScript split and why, and the project root `README.md` for
-why this continues past the hackathon regardless of outcome.
+why this continues past the project-sprint regardless of outcome.

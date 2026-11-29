@@ -1,6 +1,6 @@
 # Judge Demo Guide
 
-What a hackathon judge gets: a live investigator workspace in the browser,
+What a project-sprint judge gets: a live investigator workspace in the browser,
 talking to a real backend over HTTPS. Every button calls a real endpoint;
 every decision shown was made by the deterministic core, sealed, and
 receipted. Nothing on the page is a mock.
@@ -42,7 +42,7 @@ and "refused, here is exactly why" is a first-class, sealed outcome.**
 | Path | State in the demo |
 |---|---|
 | Prepare / Execute / Recover, all reads | Live, free, deterministic |
-| Ask Muse | Live, one billed Meta API call per click (hackathon credits) |
+| Ask Muse | Live, one billed Meta API call per click (project-sprint credits) |
 | SAM 3.1 capture segmentation | Live, billed per capture, only when enabled |
 | Analyze with Laya | Honest `503` in this deployment (the `torch` extra is not installed in the demo image); the core is unaffected |
 | Simulate (dev only) | Enabled for the demo so judges can trigger staleness; a real deployment gates it |
@@ -69,7 +69,7 @@ a VPS):
 docker build -t krakadyl-api .
 docker run -p 8000:8000 \
   -e KRAKADYL_OPERATOR_TOKENS='<hashes from tools/operator_token.py>' \
-  -e META_API_KEY='<Meta key with hackathon credits>' \
+  -e META_API_KEY='<Meta key with project-sprint credits>' \
   -e KRAKADYL_ENABLE_SAM=1 \
   -e KRAKADYL_ENABLE_DEV_ROUTES=1 \
   -e KRAKADYL_CORS_ORIGINS='https://<vercel-app>.vercel.app' \

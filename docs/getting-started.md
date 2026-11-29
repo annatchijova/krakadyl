@@ -13,7 +13,7 @@ Meta key, Muse Spark and SAM 3.1 run live.
 - Python 3.11 or newer
 - Node.js 20 or newer (for the Vite frontend)
 - git
-- A Meta API key with hackathon credits — this is a Meta hackathon, so plug in
+- A Meta API key with project-sprint credits — this is a Meta project-sprint, so plug in
   your own key and watch Muse Spark and SAM 3.1 work. Without it the
   deterministic core still runs fully; only "Ask Muse" and SAM captures refuse,
   honestly and before any call.

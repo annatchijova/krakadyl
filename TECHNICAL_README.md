@@ -989,7 +989,7 @@ a decision without a falsifier is a preference, not engineering.
   team, one database file, `BEGIN IMMEDIATE` discipline) with zero
   operational surface. A server database and multi-worker hardening are
   deferred, named, and unclaimed.
-- **Local Bearer [REDACTED] not an IdP.** Correct scope for a hackathon-built
+- **Local Bearer [REDACTED] not an IdP.** Correct scope for a project-sprint-built
   local deployment; production lifecycle (expiry, rotation, MFA, directory)
   is specified as future work, not faked.
 - **Prepare/execute split with full revalidation.** The gap between deciding
