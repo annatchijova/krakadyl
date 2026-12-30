@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <meta name="description" content="Explore the KRAKADYL research map: investigative failures, verification, capabilities, domain context, and roadmap.">
+  <title>KRAKADYL — Research map</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#092624;--surface:#0f3330;--surface2:#123c38;--line:#1d4a45;--text:#e8f3ee;--muted:#9fb8b1;--mint:#d6ff7f;--teal:#8fe6c9;--amber:#ffbf8a;--max:1040px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,rgba(214,255,127,.06),transparent),radial-gradient(900px 500px at -10% 20%,rgba(102,84,192,.06),transparent),var(--bg);color:var(--text);font:16px/1.6 "Manrope",system-ui,sans-serif}
+    a{color:inherit} .wrap{width:min(calc(100% - 40px),var(--max));margin-inline:auto}
+    .topbar{height:64px;border-bottom:1px solid var(--line);display:flex;align-items:center}.topbar .wrap{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:14px;font-weight:700;letter-spacing:.03em}.mark{width:30px;height:30px;border-radius:7px;background:var(--bg);border:1px solid var(--mint);display:grid;place-items:center;color:var(--mint);font:600 15px "IBM Plex Mono",monospace}.toplinks{display:flex;gap:22px;color:var(--muted);font-size:13px}.toplinks a{text-decoration:none}.toplinks a:hover{color:var(--mint)}
+    .hero{padding:76px 0 46px}.eyebrow{color:#a0d7c4;font:600 .78rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.hero h1{font-size:clamp(38px,6.7vw,68px);line-height:1.02;letter-spacing:-.045em;max-width:850px;margin:18px 0}.hero p{max-width:760px;color:var(--muted);font-size:18px;margin:18px 0 0}.hero strong{color:var(--text);font-weight:600}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.pill{border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:var(--text);font-size:13px;text-decoration:none;background:#ffffff08}.pill.primary{border-color:transparent;background:var(--mint);color:#10251f;font-weight:750}.pill:hover{transform:translateY(-1px)}
+    .overview{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 70px #0005}.overview-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:2px 4px 16px}.overview-head h2{font-size:15px;margin:0;letter-spacing:.02em}.overview-head span{font-size:12px;color:var(--muted)}.overview img{width:100%;height:auto;display:block;border-radius:12px;background:#fff;cursor:zoom-in}
+    .section-head{padding:80px 0 24px;display:flex;align-items:end;justify-content:space-between;gap:20px}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.05;letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:460px;margin:0}.kicker{font-size:11px;color:var(--teal);text-transform:uppercase;font-weight:750;letter-spacing:.1em}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-bottom:72px}.card{overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:13px;transition:border-color .2s,transform .2s}.card:hover{border-color:var(--mint);transform:translateY(-3px)}.card-top{padding:20px 20px 14px;display:flex;align-items:start;justify-content:space-between;gap:14px}.num{font-size:11px;color:var(--mint);font-weight:800;letter-spacing:.14em}.card h3{font-size:19px;line-height:1.2;margin:6px 0 0;letter-spacing:-.02em}.card p{font-size:13px;color:var(--muted);margin:8px 0 0;max-width:470px}.open{color:var(--mint);font-size:12px;text-decoration:none;white-space:nowrap;padding-top:4px}.card img{display:block;width:100%;height:auto;cursor:zoom-in;border-top:1px solid var(--line);background:#fff}.note{margin:0 0 64px;padding:22px 24px;border-left:3px solid var(--amber);background:#f3bd7510;color:var(--muted);border-radius:0 14px 14px 0;font-size:14px}.note strong{color:var(--text)}footer{border-top:1px solid #ffffff14;padding:24px 0 38px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px}
+    dialog{width:min(96vw,1500px);max-width:none;max-height:94vh;padding:0;border:1px solid #ffffff30;border-radius:16px;background:var(--bg);color:var(--text);box-shadow:0 30px 120px #000b}dialog::backdrop{background:#05090dcc;backdrop-filter:blur(6px)}.dialog-bar{position:sticky;top:0;background:#092624ed;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;z-index:1}.dialog-bar strong{font-size:13px}.close{border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--text);padding:8px 13px;cursor:pointer}.dialog-image{display:block;width:100%;height:auto;cursor:zoom-out}.dialog-help{padding:8px 16px 14px;color:var(--muted);font-size:12px}
+    @media(max-width:700px){.wrap{width:min(calc(100% - 24px),var(--max))}.topbar{height:60px}.toplinks{gap:12px;font-size:12px}.hero{padding:56px 0 32px}.hero p{font-size:16px}.overview{padding:12px;border-radius:16px}.overview-head{align-items:start;flex-direction:column;gap:3px}.section-head{padding-top:58px;display:block}.section-head p{margin-top:12px}.grid{grid-template-columns:1fr;gap:14px}.card-top{padding:17px}.foot{display:block}.foot span{display:block;margin-top:5px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">K</span><span>KRAKADYL</span></a><nav class="toplinks" aria-label="Page navigation"><a href="#overview">Overview</a><a href="#map">Map sections</a></nav></div></header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="eyebrow">Research · 2026</div>
+      <h1 id="title">A map of the research.</h1>
+      <p>KRAKADYL research connects <strong>investigative-process failures</strong> with verifiable state, bounded authority, evidence handling, and real working conditions.</p>
+      <div class="hero-actions"><a class="pill primary" href="#map">Explore the six views <span aria-hidden="true">↘</span></a><a class="pill" href="#note">How to read this map</a></div>
+    </section>
+    <section id="overview" class="overview" aria-labelledby="overview-title">
+      <div class="overview-head"><h2 id="overview-title">Full map · six captured views</h2><span>Open the overview to enlarge it</span></div>
+      <img class="zoomable" src="assets/overview.png" alt="Contact sheet showing all six areas of the KRAKADYL research map." data-title="Full research map — overview">
+    </section>
+    <section id="map" aria-labelledby="map-title">
+      <div class="section-head"><div><div class="kicker">Explore the map</div><h2 id="map-title">Six connected views</h2></div><p>Open any panel to see it larger. The original labels are preserved so the map remains faithful to the research notebook.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-top"><div><span class="num">01 / PROBLEM</span><h3>Executive summary and core problem</h3><p>Reported versus verified, failure outcomes, and the problem KRAKADYL addresses.</p></div><a class="open" href="assets/01-executive-summary.png" target="_blank" rel="noopener">Full image ↗</a></div><img class="zoomable" src="assets/01-executive-summary.png" alt="Research map: executive summary and core problem." data-title="01 — Executive summary and core problem" loading="lazy"></article>
+        <article class="card"><div class="card-top"><div><span class="num">02 / FAILURE MODES</span><h3>Investigative-process failures</h3><p>Operational failures, interruptions, authority changes, and unverified tasks.</p></div><a class="open" href="assets/02-investigative-failures.png" target="_blank" rel="noopener">Full image ↗</a></div><img class="zoomable" src="assets/02-investigative-failures.png" alt="Research map: investigative-process failures." data-title="02 — Investigative-process failures" loading="lazy"></article>
+        <article class="card"><div class="card-top"><div><span class="num">03 / VERIFICATION</span><h3>Verified state and code inspection</h3><p>Lifecycle rules, test execution, receipts, and separation of evidence states.</p></div><a class="open" href="assets/03-verified-state.png" target="_blank" rel="noopener">Full image ↗</a></div><img class="zoomable" src="assets/03-verified-state.png" alt="Research map: verified state and code inspection." data-title="03 — Verified state and code inspection" loading="lazy"></article>
+        <article class="card"><div class="card-top"><div><span class="num">04 / DOMAIN</span><h3>Domain Context &amp; Precedents</h3><p>Evidence expiry, legal and industrial precedents, and operational context.</p></div><a class="open" href="assets/04-domain-context.png" target="_blank" rel="noopener">Full image ↗</a></div><img class="zoomable" src="assets/04-domain-context.png" alt="Research map: Domain Context and Precedents." data-title="04 — Domain Context & Precedents" loading="lazy"></article>
+        <article class="card"><div class="card-top"><div><span class="num">05 / COMPARISON</span><h3>Comparative Analysis &amp; Capabilities</h3><p>Human factors, bounded agents, DFIR instrument roles, and comparison points.</p></div><a class="open" href="assets/05-comparative-analysis.png" target="_blank" rel="noopener">Full image ↗</a></div><img class="zoomable" src="assets/05-comparative-analysis.png" alt="Research map: Comparative Analysis and Capabilities." data-title="05 — Comparative Analysis & Capabilities" loading="lazy"></article>
+        <article class="card"><div class="card-top"><div><span class="num">06 / VALUE &amp; ROADMAP</span><h3>Value Proposition &amp; Recommendations</h3><p>Target audiences, capability matrix, recommendations, and post-hackathon roadmap.</p></div><a class="open" href="assets/06-value-proposition.png" target="_blank" rel="noopener">Full image ↗</a></div><img class="zoomable" src="assets/06-value-proposition.png" alt="Research map: Value Proposition and Recommendations." data-title="06 — Value Proposition & Recommendations" loading="lazy"></article>
+      </div>
+    </section>
+    <aside id="note" class="note"><strong>How to read this map:</strong> it is a navigation view of the research and its lines of inquiry. The map is not primary evidence; claims should be checked against the cited sources and project artifacts.</aside>
+  </main>
+  <footer><div class="wrap foot"><span>KRAKADYL · Research map</span><span>Source: research mind map captured in Gemini Notebook · 2026</span></div></footer>
+  <dialog id="viewer" aria-label="Expanded research map image"><div class="dialog-bar"><strong id="viewer-title">Research map</strong><button class="close" type="button" id="close-viewer">Close <span aria-hidden="true">×</span></button></div><img class="dialog-image" id="viewer-image" alt=""><div class="dialog-help">Press Esc, click the image, or use Close to return to the page.</div></dialog>
+  <script>
+    const viewer=document.querySelector('#viewer');
+    const viewerImage=document.querySelector('#viewer-image');
+    const viewerTitle=document.querySelector('#viewer-title');
+    function openViewer(src,alt,title){viewerImage.src=src;viewerImage.alt=alt||'';viewerTitle.textContent=title||'Research map';viewer.showModal();}
+    document.querySelectorAll('.zoomable').forEach(image=>image.addEventListener('click',()=>openViewer(image.src,image.alt,image.dataset.title)));
+    // "Full image" links open the in-page viewer instead of a dead-end new tab
+    document.querySelectorAll('a.open').forEach(a=>a.addEventListener('click',event=>{event.preventDefault();const card=a.closest('.card');const img=card?card.querySelector('img'):null;openViewer(a.getAttribute('href'),img?img.alt:'',img?img.dataset.title:'Research map');}));
+    document.querySelector('#close-viewer').addEventListener('click',()=>viewer.close());
+    // close on: backdrop click, clicking the enlarged image, or Escape (native)
+    viewer.addEventListener('click',event=>{if(event.target===viewer||event.target===viewerImage)viewer.close()});
+  </script>
+</body>
+</html>
